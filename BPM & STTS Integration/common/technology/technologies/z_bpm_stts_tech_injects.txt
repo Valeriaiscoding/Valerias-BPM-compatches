@@ -1,0 +1,11 @@
+﻿INJECT:mass_propaganda = {
+	modifier = {
+		country_bolster_attraction_factor = -0.30
+	}
+}
+
+INJECT:political_agitation = {
+	modifier = {
+		country_rigidity_baseline_add = -5
+	}
+}

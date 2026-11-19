@@ -318,10 +318,6 @@ REPLACE_OR_CREATE:amendment_extra_dividend_tax = { #up to 95% like in USA in WW2
 		country_rigidity_baseline_add = -10
 	}
 
-	tax_modifier_very_low = {
-		tax_dividends_add = 0.05
-	}
-
 	tax_modifier_low = {
 		tax_dividends_add = 0.15
 
@@ -338,14 +334,14 @@ REPLACE_OR_CREATE:amendment_extra_dividend_tax = { #up to 95% like in USA in WW2
 	tax_modifier_medium = {
 		tax_dividends_add = 0.35
 
-		state_machinists_investment_pool_contribution_add = -0.05
-		state_farmers_investment_pool_contribution_add = -0.05
-		state_engineers_investment_pool_contribution_add = -0.075
-		state_bureaucrats_investment_pool_contribution_add = -0.075
-		state_shopkeepers_investment_pool_contribution_add = -0.1
-		state_clergymen_investment_pool_contribution_add = -0.1
-		state_aristocrats_investment_pool_contribution_add = -0.1
-		state_capitalists_investment_pool_contribution_add = -0.15
+		state_machinists_investment_pool_contribution_add = -0.04
+		state_farmers_investment_pool_contribution_add = -0.04
+		state_engineers_investment_pool_contribution_add = -0.055
+		state_bureaucrats_investment_pool_contribution_add = -0.055
+		state_shopkeepers_investment_pool_contribution_add = -0.08
+		state_clergymen_investment_pool_contribution_add = -0.08
+		state_aristocrats_investment_pool_contribution_add = -0.08
+		state_capitalists_investment_pool_contribution_add = -0.12
 	}
 
 	tax_modifier_high = {

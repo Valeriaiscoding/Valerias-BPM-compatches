@@ -45,7 +45,7 @@
 	}
 }
 
-implement_extra_dividend_tax = {
+REPLACE_OR_CREATE:implement_extra_dividend_tax = {
 	is_shown = {
 		has_law = law_type:law_graduated_taxation
 		NOT = {
