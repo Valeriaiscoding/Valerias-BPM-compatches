@@ -1,0 +1,179 @@
+﻿# Korea
+
+TRY_REPLACE:ecchi_kor_daewongun = {
+    first_name = Ha-eung # Heungseon Daewongun
+    last_name = Yi
+    historical = yes
+    culture = cu:korean
+    home_region = STATE_SEOUL
+
+    ideology = ideology_moderate
+    interest_group = ig_landowners
+	dna = ecchi_dna_daewongun
+    birth_date = 1820.12.21
+    traits = { cruel cautious romantic experienced_political_operator }
+    interest_group_leader_usage = {
+        country_trigger = {
+            exists = c:KOR
+            this = c:KOR
+        }
+        interest_group_trigger = {
+            bpm_ig_is_marginal = no
+			bpm_ig_enabled = yes
+            is_interest_group_type = ig_reactionaries
+        }
+        earliest_usage_date = 1864.1.1
+        latest_usage_date = 1898.2.22
+        #chance = 65
+    }
+}
+
+TRY_REPLACE:ecchi_kor_son_byonghi = {
+    first_name = ecchi_Byong-hi
+    last_name = ecchi_Son
+    historical = yes
+    culture = cu:korean
+    home_region = STATE_SARIWON
+
+    ideology = ideology_theocrat
+    interest_group = ig_devout
+	dna = ecchi_dna_song_byong_hi
+    birth_date = 1861.4.8
+    traits = { pious innovative }
+    interest_group_leader_usage = {
+        country_trigger = {
+            exists = c:KOR
+            this = c:KOR
+        }
+        interest_group_trigger = {
+            bpm_ig_is_marginal = no
+			bpm_ig_enabled = yes
+            OR = {
+                is_interest_group_type = ig_devout
+                is_interest_group_type = ig_rural_folk
+            }
+        }
+        earliest_usage_date = 1890.1.1
+        latest_usage_date = 1922.5.19
+        #chance = 65
+    }
+}
+
+## Ho Hon
+
+TRY_REPLACE:ecchi_kor_ho_hon = {
+    first_name = ecchi_Hon
+    last_name = ecchi_Ho_1
+    historical = yes
+    culture = cu:korean
+    home_region = STATE_SEOUL
+
+    ideology = ideology_humanitarian
+    interest_group = ig_intelligentsia
+    dna = ecchi_dna_ho_hon
+    birth_date = 1885.7.22
+    traits = { pious ambitious }
+    interest_group_leader_usage = {
+        country_trigger = {
+            exists = c:KOR
+            this = c:KOR
+        }
+        interest_group_trigger = {
+            is_interest_group_type = ig_revolutionist_socialists
+        }
+        earliest_usage_date = 1919.1.1
+        latest_usage_date = 1951.8.16
+        #chance = 65
+    }
+}
+
+## Lee Hang-ro 이항로
+
+TRY_REPLACE:ecchi_kor_hang_ro = {
+    first_name = Lee
+    last_name = ecchi_Hang_ro
+    historical = yes
+    culture = cu:korean
+    home_region = STATE_SARIWON
+    ig_leader = yes
+    ideology = ideology_theocrat
+    interest_group = ig_devout
+    #dna = ecchi_dna_ho_hon
+    birth_date = 1792.1.1
+    traits = { honorable erudite }
+}
+
+## Jeong Hak-yu 정학유
+
+TRY_REPLACE:ecchi_kor_hak_yu = {
+    first_name = ecchi_Jeong
+    last_name = ecchi_Hak_yu
+    historical = yes
+    culture = cu:korean
+    home_region = STATE_BUSAN
+
+    ideology = ideology_moderate
+    interest_group = ig_rural_folk
+    #dna = ecchi_dna_ho_hon
+    birth_date = 1786.1.1
+    traits = { erudite persistent }
+}
+
+# Seo Jae-pil
+# Independent newspaper and Independence Club from 1896; democratic reform, US Protestant conversion. Survived to 1951.
+# Source: https://contents.history.go.kr/mobile/kc/view.do?levelId=kc_n401500
+TRY_REPLACE:ecchi_kor_seo_jae_pil = {
+    first_name = ecchi_Jae_pil
+    last_name = ecchi_Seo
+    historical = yes
+    is_agitator = yes
+    culture = cu:korean
+    religion = rel:protestant
+    home_region = STATE_SEOUL
+    ideology = ideology_republican
+    interest_group = ig_radicals
+    dna = ecchi_dna_kor_seo_jae_pil
+    birth_date = 1864.1.17
+    traits = { literary innovative }
+    agitator_usage = {
+        country_trigger = {
+            has_state_in_state_region = STATE_SEOUL
+        }
+        interest_group_trigger = {
+            is_interest_group_type = ig_intelligentsia
+        }
+        earliest_usage_date = 1896.1.1
+        latest_usage_date = 1936.1.1
+        chance = 65
+    }
+}
+
+# An Jung-geun
+# Anti-colonial resistance from 1907 and Catholic faith; sovereignty rather than racial exclusion.
+# Source: https://www.korea.net/NewsFocus/Culture/view?articleId=129419
+TRY_REPLACE:ecchi_kor_an_jung_geun = {
+    first_name = ecchi_Jung_geun
+    last_name = ecchi_An
+    historical = yes
+    is_agitator = yes
+    culture = cu:korean
+    religion = rel:catholic
+    home_region = STATE_SARIWON
+    ideology = ideology_humanitarian
+    interest_group = ig_radicals
+    dna = ecchi_dna_kor_an_jung_geun
+    birth_date = 1879.9.2
+    # age = 30
+    traits = { brave pious }
+    agitator_usage = {
+        country_trigger = {
+            has_state_in_state_region = STATE_SARIWON
+        }
+        interest_group_trigger = {
+            is_interest_group_type = ig_radicals
+        }
+        earliest_usage_date = 1907.1.1
+        latest_usage_date = 1910.3.26
+        chance = 65
+    }
+}

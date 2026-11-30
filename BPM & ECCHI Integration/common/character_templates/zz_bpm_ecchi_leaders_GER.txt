@@ -1,0 +1,784 @@
+﻿# Germany - politicians
+
+TRY_REPLACE:ecchi_ger_hitler = {
+	first_name = Adolf
+	last_name = ecchi_Hitler
+	culture = cu:south_german
+	home_region = STATE_AUSTRIA
+	religion = rel:protestant
+	ideology = ideology_fascist
+	interest_group = ig_fascists
+	dna = ecchi_dna_adolf_hitler
+	birth_date = 1889.4.20
+	traits = { meticulous demagogue inspirational_orator direct cruel }
+	interest_group_leader_usage = {
+		country_trigger = {
+			morgenrote_is_active = no
+			OR = {
+				AND = {
+					exists = c:GER
+					this = c:GER
+					NOT = {
+						exists = c:BAV
+						exists = c:SGF
+					}
+				}
+				 AND = {
+					exists = c:SGF
+					this = c:SGF
+					NOT = { exists = c:BAV }
+				}
+				AND = {
+					exists = c:BAV
+					this = c:BAV
+				}
+			}
+		}
+		interest_group_trigger = {
+			bpm_ig_is_marginal = no
+			bpm_ig_enabled = yes
+			is_interest_group_type = ig_fascists
+		}
+		earliest_usage_date = 1920.4.1
+		latest_usage_date = 1945.4.30
+		#chance = 65
+	}
+}
+
+
+# Germany - Industrialists
+
+TRY_REPLACE:ecchi_ger_einstein = {
+    first_name = Albert
+    last_name = ecchi_Einstein
+    historical = yes
+    culture = cu:south_german
+    home_region = STATE_BADEN
+    religion = rel:jewish
+    ideology = ideology_pacifist
+    interest_group = ig_intelligentsia
+	dna = ecchi_dna_albert_einstein
+    birth_date = 1879.3.14
+    traits = { meticulous reserved innovative }
+    interest_group_leader_usage = {
+		country_trigger = {
+			morgenrote_is_active = no #This character is in Morgenröte and should not spawn if Morgenröte is active
+			OR = {
+				AND = {
+					exists = c:USA
+					this = c:USA
+					NOT = {
+						exists = c:GER
+						exists = c:PRU
+					}
+				}
+				 AND = {
+					exists = c:GER
+					this = c:GER
+					NOT = { exists = c:PRU }
+				}
+				AND = {
+					exists = c:PRU
+					this = c:PRU
+				}
+			}
+		}
+        interest_group_trigger = {
+            is_interest_group_type = ig_intelligentsia
+        }
+        earliest_usage_date = 1915.1.1
+        latest_usage_date = 1955.4.18
+        chance = 25
+    }
+}
+
+TRY_REPLACE:ecchi_ger_friedrich_krupp = {
+    first_name = ecchi_Friedrich_Alfred
+    last_name = ecchi_Krupp
+    historical = yes
+    culture = cu:north_german
+    home_region = STATE_WESTPHALIA
+    religion = rel:protestant
+    ideology = ideology_jingoist_leader
+    interest_group = ig_industrialists
+	dna = ecchi_dna_friedrich_krupp
+    birth_date = 1854.2.17
+    traits = { ambitious romantic }
+    interest_group_leader_usage = {
+		country_trigger = {
+			OR = {
+				AND = {
+					exists = c:GER
+					this = c:GER
+					NOT = {
+						exists = c:WES
+						exists = c:NGF
+					}
+				}
+				 AND = {
+					exists = c:NGF
+					this = c:NGF
+					NOT = { exists = c:WES }
+				}
+				AND = {
+					exists = c:WES
+					this = c:WES
+				}
+			}
+		}
+        interest_group_trigger = {
+            is_interest_group_type = ig_industrialists
+        }
+        earliest_usage_date = 1887.1.1
+        latest_usage_date = 1902.11.22
+        #chance = 65
+    }
+	executive_usage = {
+		country_trigger = {
+			has_dlc_feature = mp1_content
+		}
+		company_trigger = {
+			is_company_type = company_type:company_krupp
+		}
+	    earliest_usage_date = 1887.1.1
+        latest_usage_date = 1902.11.22
+		#guaranteed to spawn if possible
+	}
+}
+
+TRY_REPLACE:ecchi_ger_wagner = {
+    first_name = Richard
+    last_name = Wagner
+    historical = yes
+    culture = cu:north_german
+    home_region = STATE_SAXONY
+    religion = rel:protestant
+    ideology = ideology_ethno_nationalist
+    interest_group = ig_intelligentsia
+	dna = ecchi_dna_richard_wagner
+    birth_date = 1813.5.22
+    traits = { romantic bigoted }
+    interest_group_leader_usage = {
+		country_trigger = {
+			morgenrote_is_active = no #This character is in Morgenröte and should not spawn if Morgenröte is active
+			OR = {
+				AND = {
+					exists = c:GER
+					this = c:GER
+					NOT = {
+						exists = c:SAX
+						exists = c:NGF
+					}
+				}
+				 AND = {
+					exists = c:NGF
+					this = c:NGF
+					NOT = { exists = c:SAX }
+				}
+				AND = {
+					exists = c:SAX
+					this = c:SAX
+				}
+			}
+		}
+        interest_group_trigger = {
+            is_interest_group_type = ig_intelligentsia
+        }
+        earliest_usage_date = 1860.1.1
+        latest_usage_date = 1883.2.13
+        chance = 25
+    }
+}
+
+TRY_REPLACE:ecchi_ger_schopenhauer = {
+    first_name = Arthur
+    last_name = ecchi_Schopenhauer
+    historical = yes
+    culture = cu:north_german
+    home_region = STATE_EAST_PRUSSIA
+    religion = rel:atheist
+    ideology = ideology_nihilist
+    interest_group = ig_intelligentsia
+	dna = ecchi_dna_arthur_schopenhauer
+    birth_date = 1788.2.22
+    traits = { direct cautious }
+    interest_group_leader_usage = {
+		country_trigger = {
+			OR = {
+				AND = {
+					exists = c:GER
+					this = c:GER
+					NOT = {
+						exists = c:PRU
+						exists = c:NGF
+					}
+				}
+				 AND = {
+					exists = c:NGF
+					this = c:NGF
+					NOT = { exists = c:PRU }
+				}
+				AND = {
+					exists = c:PRU
+					this = c:PRU
+				}
+			}
+		}
+        interest_group_trigger = {
+            is_interest_group_type = ig_intelligentsia
+        }
+        earliest_usage_date = 1836.1.1
+        latest_usage_date = 1860.9.21
+        chance = 25
+    }
+}
+
+TRY_REPLACE:ecchi_ger_nietzsche = {
+    first_name = Friedrich
+    last_name = ecchi_Nietzsche
+    historical = yes
+    culture = cu:north_german
+    home_region = STATE_ANHALT
+    religion = rel:atheist
+    ideology = ideology_nihilist
+    interest_group = ig_intelligentsia
+	dna = ecchi_dna_friedrich_nietzsche
+    birth_date = 1844.10.15
+    traits = { brave romantic direct psychological_affliction opium_addiction }
+    interest_group_leader_usage = {
+		country_trigger = {
+			OR = {
+				AND = {
+					exists = c:GER
+					this = c:GER
+					NOT = {
+						exists = c:SAX
+						exists = c:NGF
+					}
+				}
+				 AND = {
+					exists = c:NGF
+					this = c:NGF
+					NOT = { exists = c:SAX }
+				}
+				AND = {
+					exists = c:SAX
+					this = c:SAX
+				}
+			}
+		}
+        interest_group_trigger = {
+            is_interest_group_type = ig_intelligentsia
+        }
+        earliest_usage_date = 1870.1.1
+        latest_usage_date = 1900.8.25
+        chance = 25
+    }
+}
+
+## Albert Schweitzer
+
+TRY_REPLACE:ecchi_ger_schweitzer = {
+	first_name = Albert
+	last_name = ecchi_Schweitzer
+	historical = yes
+	culture = cu:south_german
+	home_region = STATE_ALSACE_LORRAINE
+    religion = rel:protestant
+	ideology = ideology_pacifist
+	interest_group = ig_devout
+	dna = ecchi_dna_albert_schweitzer
+	birth_date = 1875.1.14
+	traits = { meticulous romantic }
+	interest_group_leader_usage = {
+		country_trigger = {
+			OR = {
+				AND = {
+					exists = c:FRA
+					this = c:FRA
+					NOT = {
+						exists = c:GER
+						exists = c:BAV
+					}
+				}
+				AND = {
+					exists = c:GER
+					this = c:GER
+					NOT = { exists = c:BAV }
+				}
+				AND = {
+					exists = c:BAV
+					this = c:BAV
+				}
+			}
+		}
+		interest_group_trigger = {
+			is_interest_group_type = ig_devout
+		}
+		earliest_usage_date = 1906.1.1
+		latest_usage_date = 1965.9.4
+		chance = 45
+	}
+}
+
+## Otto Hahn
+
+TRY_REPLACE:ecchi_ger_hahn = {
+	first_name = Otto
+	last_name = ecchi_Hahn
+	historical = yes
+	culture = cu:south_german
+	home_region = STATE_RHINELAND
+	religion = rel:protestant
+	ideology = ideology_moderate # Was "against" nazis but worked on their nuclear program
+	interest_group = ig_intelligentsia
+	dna = ecchi_dna_otto_hahn
+	birth_date = 1879.3.8
+	traits = { erudite innovative }
+	interest_group_leader_usage = {
+		country_trigger = {
+			OR = {
+				AND = {
+					exists = c:GER
+					this = c:GER
+					NOT = {
+						exists = c:BAV
+						exists = c:WUR
+					}
+				}
+				AND = {
+					exists = c:WUR
+					this = c:WUR
+					NOT = { exists = c:BAV }
+				}
+				AND = {
+					exists = c:BAV
+					this = c:BAV
+				}
+			}
+		}
+		interest_group_trigger = {
+			is_interest_group_type = ig_intelligentsia
+		}
+		earliest_usage_date = 1907.1.1
+		latest_usage_date = 1968.7.28
+		#chance = 55
+	}
+}
+
+## Carl Benz
+
+TRY_REPLACE:ecchi_ger_benz_carl = {
+	dna = mr_ger_benz_carl
+	first_name = ecchi_Carl_Friedrich
+	last_name = ecchi_benz
+	culture = cu:south_german
+	religion = rel:protestant
+	home_region = STATE_BADEN
+	interest_group = ig_industrialists
+	birth_date = 1844.11.25
+	historical = yes
+	ideology = ideology_market_liberal
+	traits = {
+		engineer
+		innovative
+		erudite
+	}
+	interest_group_leader_usage = {
+		country_trigger = {
+			OR = {
+				morgenrote_is_active = no
+				AND = {
+					exists = c:GER
+					this = c:GER
+					NOT = {
+						exists = c:BAD
+						exists = c:BAV
+					}
+				}
+				AND = {
+					exists = c:BAD
+					this = c:BAD
+				}
+				AND = {
+					exists = c:BAV
+					this = c:BAV
+					NOT = { exists = c:BAD }
+				}
+			}
+		}
+		interest_group_trigger = {
+			is_interest_group_type = ig_industrialists
+		}
+		earliest_usage_date = 1871.1.1
+		latest_usage_date = 1929.4.4
+		#chance = 65
+	}
+}
+
+## August Bebel
+
+TRY_REPLACE:ecchi_ger_bebel = {
+	first_name = August
+	last_name = ecchi_Bebel
+	culture = cu:north_german
+	religion = rel:protestant
+	historical = yes
+	home_region = STATE_RHINELAND
+	ideology = ideology_state_socialist
+	interest_group = ig_reformist_socialists
+	dna = ecchi_dna_august_bebel
+	birth_date = 1840.2.22
+	traits = { ambitious wrathful }
+	interest_group_leader_usage = {
+		country_trigger = {
+			has_state_in_state_region = STATE_NORTH_RHINE
+			NOT = {
+				country_average_cultural_acceptance = { target = cu:north_german value < acceptance_status_4 }
+			}
+			has_technology_researched = socialism
+		}
+		interest_group_trigger = {
+			is_interest_group_type = ig_reformist_socialists
+			bpm_ig_enabled = yes
+			bpm_ig_is_marginal = no
+		}
+		earliest_usage_date = 1860.1.1
+		latest_usage_date = 1913.8.13
+		#chance = 55
+	}
+}
+
+## Wilhelm Liebknecht
+
+TRY_REPLACE:ecchi_ger_wilhelm_liebknecht = {
+	first_name = Wilhelm
+	last_name = ecchi_Liebknecht
+	culture = cu:north_german
+	religion = rel:protestant
+	historical = yes
+	ideology = ideology_center_leader
+	interest_group = ig_revolutionist_socialists
+	dna = ecchi_dna_wilhelm_liebknecht
+	home_region = STATE_HESSE
+	birth_date = 1826.3.29
+	traits = { ambitious persistent }
+	interest_group_leader_usage = {
+		country_trigger = {
+			has_state_in_state_region = STATE_HESSE
+			NOT = {
+				country_average_cultural_acceptance = { target = cu:north_german value < acceptance_status_4 }
+			}
+			has_technology_researched = socialism
+			NOT = { has_law = law_type:law_council_republic }
+		}
+		interest_group_trigger = {
+			bpm_ig_is_marginal = no
+			bpm_ig_enabled = yes
+			is_interest_group_type = ig_revolutionist_socialists
+		}
+		earliest_usage_date = 1850.1.1
+		latest_usage_date = 1900.8.7
+		#chance = 55
+	}
+}
+
+## Friedrich Ebert
+
+TRY_REPLACE:ecchi_ger_ebert = {
+	first_name = Friedrich
+	last_name = ecchi_Ebert
+	culture = cu:north_german
+	religion = rel:protestant
+	historical = yes
+	ideology = ideology_state_socialist
+	home_region = STATE_BADEN
+	interest_group = ig_reformist_socialists
+	dna = ecchi_dna_karl_liebknecht
+	birth_date = 1871.2.4
+	traits = { ambitious wrathful }
+	interest_group_leader_usage = {
+		country_trigger = {
+			has_state_in_state_region = STATE_BADEN
+			NOT = {
+				country_average_cultural_acceptance = { target = cu:north_german value < acceptance_status_4 }
+			}
+			has_technology_researched = socialism
+		}
+		interest_group_trigger = {
+			is_interest_group_type = ig_reformist_socialists
+		}
+		earliest_usage_date = 1890.1.1
+		latest_usage_date = 1925.2.28
+		#chance = 65
+	}
+}
+
+## Clara Zetkin
+
+TRY_REPLACE:ecchi_ger_zetkin = {
+	first_name = Clara
+	last_name = ecchi_Zetkin
+	culture = cu:north_german
+	religion = rel:protestant
+	historical = yes
+	female = yes
+	home_region = STATE_SAXONY
+	ideology = ideology_feminist
+	interest_group = ig_revolutionist_socialists
+	dna = ecchi_dna_clara_zetkin
+	birth_date = 1857.7.5
+	traits = { ambitious persistent charismatic }
+	interest_group_leader_usage = {
+		country_trigger = {
+			has_state_in_state_region = STATE_SAXONY
+			NOT = {
+				country_average_cultural_acceptance = { target = cu:north_german value < acceptance_status_4 }
+			}
+			has_technology_researched = feminism
+		}
+		interest_group_trigger = {
+			is_interest_group_type = ig_revolutionist_socialists
+		}
+		earliest_usage_date = 1883.1.1
+		latest_usage_date = 1933.6.20
+		#chance = 65
+	}
+	on_created = {
+		if = {
+			limit = {
+				owner = {
+					OR = {
+						has_law_or_variant = law_type:law_womens_suffrage
+						has_law = law_type:law_women_in_the_workplace
+					}
+					has_technology_researched = socialism
+				}
+			}
+			set_ideology = ideology:ideology_communist_leader
+		}
+	}
+}
+
+## Martin Leo Arons
+
+TRY_REPLACE:ecchi_ger_arons = {
+	first_name = ecchi_Martin_Leo
+	last_name = ecchi_Arons
+	culture = cu:north_german
+	religion = rel:jewish
+	historical = yes
+	home_region = STATE_BRANDENBURG
+	ideology = ideology_state_socialist
+	interest_group = ig_reformist_socialists
+	dna = ecchi_dna_martin_arons
+	role = character_role_magnate
+	holding_type = building_financial_district
+	birth_date = 1856.3.10
+	traits = { ambitious wrathful basic_entrepreneur }
+	agitator_usage = {
+		country_trigger = {
+			has_state_in_state_region = STATE_BRANDENBURG
+			NOT = {
+				country_average_cultural_acceptance = { target = cu:north_german value < acceptance_status_4 }
+			}
+			has_technology_researched = socialism
+		}
+		interest_group_trigger = {
+			is_interest_group_type = ig_reformist_socialists
+		}	
+		earliest_usage_date = 1890.1.1
+		latest_usage_date = 1919.10.10
+		#chance = 55
+	}
+}
+
+## Eduard Bernstein
+
+TRY_REPLACE:ecchi_ger_bernstein = {
+	first_name = Eduard
+	last_name = ecchi_Bernstein
+	culture = cu:north_german
+	religion = rel:jewish
+	historical = yes
+	ideology = ideology_center_leader
+	interest_group = ig_reformist_socialists
+	home_region = STATE_BRANDENBURG
+	dna = ecchi_dna_eduard_bernstein
+	birth_date = 1850.1.6
+	traits = { ambitious wrathful }
+	interest_group_leader_usage = {
+		country_trigger = {
+			has_state_in_state_region = STATE_BRANDENBURG
+			NOT = {
+				country_average_cultural_acceptance = { target = cu:north_german value < acceptance_status_4 }
+			}
+			has_technology_researched = socialism
+		}
+		interest_group_trigger = {
+			bpm_ig_is_marginal = no
+			bpm_ig_enabled = yes
+			is_interest_group_type = ig_reformist_socialists
+		}
+		earliest_usage_date = 1870.1.1
+		latest_usage_date = 1919.11.18
+		#chance = 50
+	}
+}
+
+## Bernhard von Lindenau
+
+TRY_REPLACE:ecchi_ger_lindenau = {
+	first_name = Bernhard
+	last_name = ecchi_von_Lindenau
+	culture = cu:north_german
+	religion = rel:protestant
+	historical = yes
+	ideology = ideology_reformer
+	home_region = STATE_SAXONY
+	interest_group = ig_petty_bourgeoisie
+	# dna = ecchi_dna_bernhard_von_lindenau
+	birth_date = 1799.6.11
+	traits = { erudite charismatic }
+	interest_group_leader_usage = {
+		country_trigger = {
+			has_state_in_state_region = STATE_SAXONY
+			NOT = {
+				country_average_cultural_acceptance = { target = cu:north_german value < acceptance_status_4 }
+			}
+		}
+		interest_group_trigger = {
+			is_interest_group_type = ig_petty_bourgeoisie
+		}
+		earliest_usage_date = 1793.1.1
+		latest_usage_date = 1854.5.21
+		#chance = 50
+	}
+}
+
+## Christian Friedrich Illgen
+
+TRY_REPLACE:ecchi_ger_illgen = {
+	first_name = ecchi_Christian_Friedrich
+	last_name = ecchi_Illgen
+	culture = cu:north_german
+	religion = rel:protestant
+	historical = yes
+	home_region = STATE_SAXONY
+	ideology = ideology_traditionalist
+	interest_group = ig_devout
+	# dna = ecchi_dna_christian_friedrich_illgen
+	birth_date = 1786.8.10
+	traits = { pious charismatic }
+	interest_group_leader_usage = {
+		country_trigger = {
+			has_state_in_state_region = STATE_SAXONY
+			NOT = {
+				country_average_cultural_acceptance = { target = cu:north_german value < acceptance_status_4 }
+			}
+		}
+		interest_group_trigger = {
+			is_interest_group_type = ig_devout
+		}
+		earliest_usage_date = 1830.1.1
+		latest_usage_date = 1844.7.4
+		#chance = 65
+	}
+}
+
+## Ernst Gustav von Gersdorff
+
+TRY_REPLACE:ecchi_ger_gersdorff = {
+	first_name = ecchi_Ernst_Gustav
+	last_name = ecchi_von_Gersdorff
+	culture = cu:north_german
+	religion = rel:protestant
+	home_region = STATE_SAXONY
+	historical = yes
+	ideology = ideology_traditionalist
+	interest_group = ig_landowners
+	# dna = ecchi_dna_ernst_gustav_von_gersdorff
+	birth_date = 1780.8.10
+	traits = { master_bureaucrat }
+	interest_group_leader_usage = {
+		country_trigger = {
+			has_state_in_state_region = STATE_SAXONY
+			NOT = {
+				country_average_cultural_acceptance = { target = cu:north_german value < acceptance_status_4 }
+			}
+		}
+		interest_group_trigger = {
+			is_interest_group_type = ig_landowners
+		}
+		earliest_usage_date = 1832.1.1
+		latest_usage_date = 1843.10.24
+		#chance = 65
+	}
+}
+
+## August von Haxthausen
+
+TRY_REPLACE:ecchi_ger_haxthausen = {
+    first_name = August
+    last_name = ecchi_von_Haxthausen
+    historical = yes
+    culture = cu:north_german
+	home_region = STATE_WESTPHALIA
+    religion = rel:catholic
+    ideology = ideology_land_reformer
+    interest_group = ig_rural_folk
+	#dna = mr_net_groen_van_prinsterer_guillaume
+	ig_leader = yes
+    birth_date = 1791.2.3
+    traits = { aesthete literary persistent }
+}
+
+## Arnold Ruge
+
+## Friedrich von Raumer
+
+TRY_REPLACE:ecchi_ger_ruge = {
+    first_name = Friedrich
+    last_name = ecchi_von_Raumer
+    historical = yes
+    culture = cu:north_german
+	home_region = STATE_ANHALT
+    religion = rel:protestant
+    ideology = ideology_liberal_leader
+    interest_group = ig_intelligentsia
+	#dna = mr_net_groen_van_prinsterer_guillaume
+	ig_leader = yes
+    birth_date = 1781.3.14
+    traits = { literary erudite demagogue }
+}
+
+## Melitta Bentz
+
+TRY_REPLACE:ecchi_ger_bentz = {
+	first_name = ecchi_Melitta
+	last_name = ecchi_Bentz
+	culture = cu:north_german
+	home_region = STATE_SAXONY
+	female = yes
+	religion = rel:protestant
+	historical = yes
+	ideology = ideology_moderate
+	interest_group = ig_industrialists
+	dna = ecchi_ger_bentz
+	birth_date = 1873.1.31
+	traits = { honorable innovative basic_entrepreneur }
+	interest_group_leader_usage = {
+		country_trigger = {
+			has_state_in_state_region = STATE_SAXONY
+			NOT = {
+				country_average_cultural_acceptance = { target = cu:north_german value < acceptance_status_4 }
+			}
+		}
+		interest_group_trigger = {
+			is_interest_group_type = ig_industrialists
+		}
+		earliest_usage_date = 1908.1.1
+		latest_usage_date = 1950.6.26
+		#chance = 65
+	}
+}

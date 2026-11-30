@@ -1708,25 +1708,3 @@ REPLACE:bpm_do_market_liberal_split = {
 	else = { create_marlib_start_characters = yes }
 }
 
-REPLACE:bpm_do_revsoc_split = { 
-	ig:ig_socialists ?= {
-		set_interest_group_name = ig_independent_socialists
-	}
-	trigger_event = { id = bpm_socialist_split.3 days = 180 }
-	bpm_add_movement_interaction = { int = revsoc_split }
-	bpm_initialize_revsocs = yes
-	trigger_event = { id = bpm_movement_splits.10 days = 31 }
-	bpm_ecchi_revsoc_split_charactes = yes
-}
-
-REPLACE:bpm_do_refsoc_split = { 
-	ig:ig_socialists ?= {
-		set_interest_group_name = ig_independent_socialists
-	}
-	trigger_event = { id = bpm_socialist_split.3 days = 180 }
-	bpm_add_movement_interaction = { int = refsoc_split }
-	bpm_initialize_refsocs = yes
-	trigger_event = { id = bpm_movement_splits.11 days = 31 }
-	bpm_ecchi_refsoc_split_charactes = yes
-
-}

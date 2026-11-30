@@ -1,0 +1,458 @@
+﻿# Japan - politicians
+
+TRY_REPLACE:ecchi_jap_enomoto = {
+    first_name = Takeaki
+    last_name = Enomoto
+    historical = yes
+    culture = cu:japanese
+    home_region = STATE_KANTO
+    religion = rel:shinto
+    ideology = ideology_moderate
+    interest_group = ig_reactionaries
+	dna = ecchi_dna_enomoto_takeaki
+    birth_date = 1836.10.5
+    traits = { experienced_naval_commander experienced_diplomat persistent }
+    interest_group_leader_usage = {
+        country_trigger = {
+            OR = {
+                AND = {
+                    exists = c:JAP
+                    this = c:JAP
+                    NOT = { exists = c:EZO }
+                }
+                AND = {
+                    exists = c:EZO
+                    this = c:EZO
+                }
+            }
+        }
+        interest_group_trigger = {
+            bpm_ig_is_marginal = no
+			bpm_ig_enabled = yes
+            OR = {
+                is_interest_group_type = ig_reactionaries
+                is_interest_group_type = ig_armed_forces
+            }
+        }
+        earliest_usage_date = 1867.1.1
+        latest_usage_date = 1908.10.26
+        #chance = 65
+    }
+}
+
+TRY_REPLACE:ecchi_jap_matsudaira = {
+    first_name = ecchi_Katamori
+    last_name = Matsudaira
+    historical = yes
+	noble = yes
+    culture = cu:japanese
+    home_region = STATE_KANTO
+    religion = rel:shinto
+    ideology = ideology_traditionalist
+    interest_group = ig_reactionaries
+	dna = ecchi_dna_matsudaira_katamori
+    birth_date = 1836.2.15
+    traits = { forest_commander traditionalist_commander}
+    commander_rank = default
+    commander_usage = {
+        country_trigger = {
+            exists = c:JAP
+            this = c:JAP
+        }
+        role = general
+        earliest_usage_date = 1860.1.1
+        latest_usage_date = 1893.12.5
+        #chance = 65
+    }
+}
+
+TRY_REPLACE:ecchi_jap_kondo = {
+    first_name = ecchi_Isami
+    last_name = Kondo
+    historical = yes
+    culture = cu:japanese
+    home_region = STATE_KANTO
+    religion = rel:shinto
+    ideology = ideology_traditionalist
+    interest_group = ig_petty_bourgeoisie
+	dna = ecchi_dna_kondo_isami
+    birth_date = 1834.11.9
+    traits = { direct persistent }
+    commander_rank = default
+    commander_usage = {
+        country_trigger = {
+            exists = c:JAP
+            this = c:JAP
+        }
+        role = general
+        earliest_usage_date = 1860.1.1
+        latest_usage_date = 1868.5.17
+        #chance = 65
+    }
+}
+
+TRY_REPLACE:ecchi_jap_hijikata = {
+    first_name = ecchi_Toshizo
+    last_name = ecchi_Hijikata
+    historical = yes
+    culture = cu:japanese
+    home_region = STATE_KANTO
+    religion = rel:shinto
+    ideology = ideology_traditionalist
+    interest_group = ig_armed_forces
+	dna = ecchi_dna_hijikata_toshizo
+    birth_date = 1835.5.31
+    traits = { cruel stalwart_defender wrathful }
+    commander_rank = default
+    commander_usage = {
+        country_trigger = {
+            OR = {
+                AND = {
+                    exists = c:JAP
+                    this = c:JAP
+                    NOT = { exists = c:EZO }
+                }
+                AND = {
+                    exists = c:EZO
+                    this = c:EZO
+                }
+            }
+        }
+        role = general
+        earliest_usage_date = 1862.1.1
+        latest_usage_date = 1869.6.20
+        #chance = 65
+    }
+}
+
+TRY_REPLACE:ecchi_jap_omura = {
+    first_name = Masujiro
+    last_name = Omura
+    historical = yes
+    culture = cu:japanese
+    home_region = STATE_CHUGOKU
+    religion = rel:shinto
+    ideology = ideology_modernizer_leader
+    interest_group = ig_armed_forces
+	dna = ecchi_dna_omura_masujiro
+    birth_date = 1824.5.30
+    traits = { innovative ambitious imperious }
+    commander_rank = default
+    commander_usage = {
+        country_trigger = {
+            exists = c:JAP
+            this = c:JAP
+        }
+        role = general
+        earliest_usage_date = 1861.1.1
+        latest_usage_date = 1869.12.7
+        #chance = 65
+    }
+}
+
+TRY_REPLACE:ecchi_jap_itagaki = {
+    first_name = ecchi_Taisuke
+    last_name = Itagaki
+    historical = yes
+    culture = cu:japanese
+    home_region = STATE_SHIKOKU
+    religion = rel:shinto
+    ideology = ideology_liberal_leader
+    interest_group = ig_liberals
+	dna = ecchi_dna_itagaki_taisuke
+    birth_date = 1837.5.21
+    traits = { innovative arrogant experienced_political_operator }
+    # interest_group_leader_usage = {
+    #     country_trigger = {
+    #         exists = c:JAP
+    #         this = c:JAP
+    #     }
+    #     interest_group_trigger = {
+    #         is_interest_group_type = ig_liberals
+    #     }
+    #     earliest_usage_date = 1869.1.1
+    #     latest_usage_date = 1919.7.16
+    #     #chance = 65
+    # }
+    agitator_usage = {
+        country_trigger = {
+            exists = c:JAP
+            this = c:JAP
+        }
+        interest_group_trigger = {
+            is_interest_group_type = ig_liberals
+        }
+        earliest_usage_date = 1869.1.1
+        latest_usage_date = 1919.7.16
+        #chance = 65
+    }
+}
+
+TRY_REPLACE:ecchi_jap_yoshihisa = {
+    first_name = ecchi_Yoshihisa #Prince Kitashirakawa Yoshihisa
+    last_name = ecchi_Kitashirakawa
+    historical = yes
+    culture = cu:japanese
+    home_region = STATE_KYUSHU
+    noble = yes
+    religion = rel:shinto
+    ideology = ideology_royalist
+    interest_group = ig_armed_forces
+    role = character_role_magnate
+    holding_type = building_manor_house
+	dna = ecchi_dna_kitashirakawa_yoshihisa
+    birth_date = 1847.4.1
+    traits = { reckless shellshocked basic_offensive_planner }
+    commander_rank = default
+    commander_usage = {
+        country_trigger = {
+            exists = c:JAP
+            this = c:JAP
+        }
+        role = general
+        earliest_usage_date = 1890.1.1
+        latest_usage_date = 1895.10.27
+        #chance = 65
+    }
+}
+
+
+TRY_REPLACE:ecchi_jap_fukuba = {
+    first_name = ecchi_Bisei
+    last_name = ecchi_Fukuba
+    historical = yes
+    culture = cu:japanese
+    home_region = STATE_SHIKOKU
+    religion = rel:shinto
+    ideology = ideology_royalist
+    interest_group = ig_devout
+	dna = ecchi_dna_fukuba_bisei
+    birth_date = 1831.8.24
+    traits = { pious arrogant scarred }
+    interest_group_leader_usage = {
+        country_trigger = {
+            exists = c:JAP
+            this = c:JAP
+        }
+        interest_group_trigger = {
+            is_interest_group_type = ig_devout
+        }
+        earliest_usage_date = 1865.1.1
+        latest_usage_date = 1907.8.14
+        #chance = 65
+    }
+}
+
+# Ainu
+
+TRY_REPLACE:ecchi_ain_imekanu = {
+    first_name = Imekanu
+    last_name = ecchi_EmptyImekanu
+    historical = yes
+    culture = cu:ainu
+    female = yes
+    religion = rel:protestant
+    ideology = ideology_theocrat
+    interest_group = ig_devout
+	dna = ecchi_dna_imekanu
+    birth_date = 1875.11.10
+    traits = { meticulous romantic }
+    interest_group_leader_usage = {
+        country_trigger = {
+            OR = {
+                AND = {
+                    exists = c:EZO
+                    this = c:EZO
+                    NOT = { exists = c:AIN }
+                }
+                AND = {
+                    exists = c:AIN
+                    this = c:AIN
+                }
+            }
+        }
+        interest_group_trigger = {
+            bpm_ig_is_marginal = no
+			bpm_ig_enabled = yes
+            OR = {
+                is_interest_group_type = ig_intelligentsia
+                is_interest_group_type = ig_devout
+            }
+        }
+        earliest_usage_date = 1892.1.1
+        latest_usage_date = 1961.4.6
+        #chance = 65
+    }
+}
+
+TRY_REPLACE:ecchi_ain_batchelor = {
+    first_name = Yaeko
+    last_name = ecchi_Batchelor
+    historical = yes
+    culture = cu:ainu
+    female = yes
+    religion = rel:protestant
+    ideology = ideology_traditionalist
+    interest_group = ig_devout
+	dna = ecchi_dna_yaeko_batchelor
+    birth_date = 1884.6.13
+    traits = { romantic brave }
+    interest_group_leader_usage = {
+        country_trigger = {
+            OR = {
+                AND = {
+                    exists = c:EZO
+                    this = c:EZO
+                    NOT = { exists = c:AIN }
+                }
+                AND = {
+                    exists = c:AIN
+                    this = c:AIN
+                }
+            }
+        }
+        interest_group_trigger = {
+            bpm_ig_is_marginal = no
+			bpm_ig_enabled = yes
+            OR = {
+                is_interest_group_type = ig_intelligentsia
+                is_interest_group_type = ig_devout
+            }
+        }
+        earliest_usage_date = 1906.1.1
+        latest_usage_date = 1962.4.29
+        #chance = 65
+    }
+}
+
+## Okubo Toshimichi
+
+TRY_REPLACE:ecchi_jap_okubo_toshimichi = {
+    first_name = ecchi_Toshimichi
+    last_name = ecchi_Okubo
+    historical = yes
+    culture = cu:japanese
+    home_region = STATE_KYUSHU
+    religion = rel:shinto
+    ideology = ideology_modernizer_leader
+    interest_group = ig_national_liberals
+	dna = ecchi_dna_okubo_toshimichi
+    birth_date = 1830.9.26
+    traits = { innovative experienced_offensive_commander }
+    interest_group_leader_usage = {
+        country_trigger = {
+            exists = c:JAP
+            this = c:JAP
+        }
+        interest_group_trigger = {
+            is_interest_group_type = ig_national_liberals
+        }
+        earliest_usage_date = 1860.1.1
+        latest_usage_date = 1878.5.14
+        #chance = 70
+    }
+}
+
+## Ito Noe
+
+TRY_REPLACE:ecchi_jap_ito_noe = {
+    first_name = ecchi_Noe
+    last_name = ecchi_Ito
+    historical = yes
+    culture = cu:japanese
+    female = yes
+    religion = rel:shinto
+    ideology = ideology_feminist
+    interest_group = ig_anarchists
+	home_region = STATE_KYUSHU
+    dna = ecchi_dna_ito_noe
+    birth_date = 1895.1.21
+    traits = {
+        persistent
+        charismatic
+        firebrand
+    }
+    agitator_usage = {
+        country_trigger = {
+            exists = c:JAP
+            this = c:JAP
+
+        }
+        interest_group_trigger = {
+            is_interest_group_type = ig_anarchists
+        }
+        earliest_usage_date = 1912.6.1
+        latest_usage_date = 1923.9.16
+        #chance = 65
+    }
+}
+
+## Kido Takayoshi
+
+TRY_REPLACE:ecchi_jap_kido_takayoshi = {
+    first_name = ecchi_Takayoshi
+    last_name = ecchi_Kido
+    historical = yes
+    culture = cu:japanese
+    home_region = STATE_CHUGOKU
+    noble = yes
+    religion = rel:shinto
+    ideology = ideology_modernizer_leader
+    interest_group = ig_radicals
+	dna = ecchi_dna_kido_takayoshi
+    birth_date = 1833.8.11
+    traits = { persistent ambitious }
+    # agitator_usage = {
+    #     country_trigger = {
+    #         exists = c:JAP
+    #         this = c:JAP
+    #     }
+    #     interest_group_trigger = {
+    #         is_interest_group_type = ig_national_liberals
+    #     }
+    #     earliest_usage_date = 1868.1.1
+    #     latest_usage_date = 1877.5.26
+    #     chance = 70
+    # }
+    interest_group_leader_usage = {
+         country_trigger = {
+            exists = c:JAP
+            this = c:JAP
+        }
+        interest_group_trigger = {
+            is_interest_group_type = ig_radicals
+        }
+        earliest_usage_date = 1868.1.1
+        latest_usage_date = 1877.5.26
+        chance = 100
+    }
+}
+
+## Yasunari Kawabata
+
+TRY_REPLACE:ecchi_jap_yasunari_kawabata = {
+    first_name = ecchi_Yasunari
+    last_name = ecchi_Kawabata
+    historical = yes
+    culture = cu:japanese
+    home_region = STATE_KANSAI
+	dna = ecchi_dna_yasunari_kawabata
+    ideology = ideology_reformer
+    interest_group = ig_liberals
+    birth_date = 1899.6.11
+    traits = { persistent literary }
+    agitator_usage = {
+        country_trigger = {
+            NOT = {
+                country_average_cultural_acceptance = { target = cu:japanese value < acceptance_status_4 }
+            }
+            has_state_in_state_region = STATE_KANSAI
+        }
+        interest_group_trigger = {
+            is_interest_group_type = ig_liberals
+        }
+        earliest_usage_date = 1924.10.1
+        latest_usage_date = 1972.4.16
+        #chance = 65
+    }
+}
