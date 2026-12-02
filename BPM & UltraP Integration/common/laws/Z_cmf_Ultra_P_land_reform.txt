@@ -26,7 +26,7 @@
 	}
 
 	modifier = {
-		country_farmers_pol_str_mult = 0.15
+		country_farmers_pol_str_add = 0.25
 		building_group_bg_subsistence_agriculture_allowed_collectivization_add = 0.25
 		building_group_bg_subsistence_ranching_allowed_collectivization_add = 0.25
 		building_group_bg_agriculture_allowed_collectivization_add = 0.25
@@ -35,15 +35,6 @@
 		state_minimum_incorporated_subsistence_arable_land_add = 0.35
 		#building_minimum_incorporated_subsistence_employment_add = 0.25
 		building_subsistence_output_mult = 0.15
-	}
-
-	institution = institution_economy 
-	institution_modifier = {
-		building_group_bg_agriculture_allowed_collectivization_add = 0.05
-		building_group_bg_ranching_allowed_collectivization_add = 0.05
-
-		state_farmers_investment_pool_efficiency_mult = 0.05
-		state_shopkeepers_investment_pool_efficiency_mult = 0.05
 	}
 
 	on_enact = {

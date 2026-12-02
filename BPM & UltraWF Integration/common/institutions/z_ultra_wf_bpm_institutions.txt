@@ -1,0 +1,5 @@
+﻿INJECT:institution_conscription = {
+    modifier = {
+        
+    }
+}

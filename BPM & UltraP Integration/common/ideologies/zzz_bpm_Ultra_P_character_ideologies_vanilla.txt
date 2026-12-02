@@ -23,7 +23,7 @@ INJECT:ideology_radical = {
 	}
 }
 
-INJECT:ideology_social_democrat = {
+INJECT:ideology_state_socialist = {
 	lawgroup_economic_system = {
 		law_command_economy = neutral
 		law_cooperative_ownership = neutral
@@ -41,7 +41,7 @@ INJECT:ideology_social_democrat = {
 	}
 }
 
-INJECT:ideology_communist = {
+INJECT:ideology_communist_leader = {
 	lawgroup_childrens_rights = {
 		law_child_labor_allowed = strongly_disapprove
 		law_restricted_child_labor = disapprove

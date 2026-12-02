@@ -1,0 +1,23 @@
+﻿REPLACE_OR_CREATE:com_law_no_womens_rights_trigger = {
+	NOT = {
+		has_variable = com_hide_law_no_womens_rights
+	}
+    NOT = {
+        has_law = law_type:law_women_in_farms
+    }
+}
+
+REPLACE_OR_CREATE:com_law_no_womens_rights_alternative_trigger = {
+	always = no
+}
+
+REPLACE_OR_CREATE:com_law_homesteading_trigger = {
+	NOT = {
+		has_variable = com_hide_law_homesteading
+	}
+    NOT = {country_has_primary_culture = cu:french}
+}
+
+REPLACE_OR_CREATE:com_law_homesteading_alternative_trigger = {
+	always = no
+}
