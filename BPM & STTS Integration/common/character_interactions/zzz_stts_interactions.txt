@@ -324,7 +324,7 @@ REPLACE:stts_spread_social_idea = {
 			has_ideology = ideology:ideology_abolitionist
 			has_ideology = ideology:ideology_radical
 			has_ideology = ideology:ideology_corporatist_leader
-			has_ideology = ideology:ideology_social_democrat
+			has_ideology = ideology:ideology_state_socialist
 			has_ideology = ideology:ideology_utopian
 			has_ideology = ideology:ideology_nihilist
 			has_ideology = ideology:ideology_feminist
@@ -392,7 +392,7 @@ REPLACE:stts_spread_social_idea = {
 				OR = {
 					has_ideology = ideology:ideology_utopian
 					has_ideology = ideology:ideology_socialist_leader
-					has_ideology = ideology:ideology_social_democrat
+					has_ideology = ideology:ideology_state_socialist
 				}		
 			}
 			owner = {
@@ -507,7 +507,7 @@ REPLACE:stts_spread_social_idea = {
 				OR = {
 					has_ideology = ideology:ideology_utopian
 					has_ideology = ideology:ideology_socialist_leader
-					has_ideology = ideology:ideology_social_democrat
+					has_ideology = ideology:ideology_state_socialist
 				}
 			}
 			owner = {
