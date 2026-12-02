@@ -6,7 +6,7 @@ REPLACE:movement_labor = { # Explicitly non-socialist labour movement
 	character_ideologies = {
 		ideology_reformer
 		ideology_radical
-		ideology_social_democrat
+		ideology_state_socialist
 		ideology_utopian
 	}
 	
@@ -82,7 +82,7 @@ REPLACE:movement_labor = { # Explicitly non-socialist labour movement
 		}
 		if = {
 			limit = {
-				has_ideology = ideology:ideology_social_democrat
+				has_ideology = ideology:ideology_state_socialist
 			}
 			multiply = {
 				value = 2
@@ -142,7 +142,7 @@ REPLACE:movement_labor = { # Explicitly non-socialist labour movement
 				OR = {
 					has_ideology = ideology:ideology_anarchist
 					has_ideology = ideology:ideology_vanguardist
-					has_ideology = ideology:ideology_communist
+					has_ideology = ideology:ideology_communist_leader
 				}
 			}
 			multiply = {
@@ -494,9 +494,9 @@ REPLACE:movement_socialist = {
 	
 	ideology = ideology_gov_socialist
 	character_ideologies = {
-		ideology_communist
+		ideology_communist_leader
 		ideology_anarchist
-		ideology_social_democrat
+		ideology_state_socialist
 		ideology_vanguardist
 		ideology_humanitarian
 	}
@@ -571,9 +571,9 @@ REPLACE:movement_socialist = {
 		OR = {
 			bpm_character_is_communist = yes
 			bpm_character_is_socialist_econ = yes
-			has_ideology = ideology:ideology_communist
+			has_ideology = ideology:ideology_communist_leader
 			has_ideology = ideology:ideology_anarchist
-			has_ideology = ideology:ideology_social_democrat
+			has_ideology = ideology:ideology_state_socialist
 			has_ideology = ideology:ideology_vanguardist
 			trigger_if = {
 				limit = {
@@ -646,7 +646,7 @@ REPLACE:movement_socialist = {
 			limit = {
 				OR = {
 					has_ideology = ideology:ideology_vanguardist
-					has_ideology = ideology:ideology_communist
+					has_ideology = ideology:ideology_communist_leader
 				}
 				NOT = {
 					owner ?= {
@@ -677,7 +677,7 @@ REPLACE:movement_socialist = {
 		}
 		else_if = {
 			limit = {
-				has_ideology = ideology:ideology_social_democrat
+				has_ideology = ideology:ideology_state_socialist
 				NOT = {
 					owner ?= {
 						any_political_movement = {
@@ -1265,9 +1265,9 @@ REPLACE:movement_anarchist = {
 			limit = {
 				OR = {
 					has_ideology = ideology:ideology_humanitarian
-					has_ideology = ideology:ideology_communist
+					has_ideology = ideology:ideology_communist_leader
 					has_ideology = ideology:ideology_vanguardist
-					has_ideology = ideology:ideology_social_democrat
+					has_ideology = ideology:ideology_state_socialist
 					has_ideology = ideology:ideology_agrarian_socialist_leader
 					has_ideology = ideology:ideology_socialist_leader
 
@@ -1641,7 +1641,7 @@ REPLACE:movement_communist = {
 	
 	ideology = ideology_gov_socialist
 	character_ideologies = {
-		ideology_communist
+		ideology_communist_leader
 		ideology_vanguardist
 	}
 	
@@ -1742,7 +1742,7 @@ REPLACE:movement_communist = {
 		if = {
 			limit = {
 				OR = {
-					has_ideology = ideology:ideology_communist
+					has_ideology = ideology:ideology_communist_leader
 					has_ideology = ideology:ideology_vanguardist
 					has_ideology = ideology:ideology_socialist_leader
 				}
@@ -1755,7 +1755,7 @@ REPLACE:movement_communist = {
 					has_ideology = ideology:ideology_humanitarian
 					has_ideology = ideology:ideology_anarchist
 					has_ideology = ideology:ideology_anarchist_syndicalist
-					has_ideology = ideology:ideology_social_democrat
+					has_ideology = ideology:ideology_state_socialist
 					has_ideology = ideology:ideology_agrarian_socialist_leader
 					has_ideology = ideology:ideology_syndicalist
 
@@ -2142,7 +2142,7 @@ movement_reformist_socialist = {
 	
 	ideology = ideology_gov_reformist_socialist
 	character_ideologies = {
-		ideology_social_democrat
+		ideology_state_socialist
 		ideology_humanitarian
 	}
 	
@@ -2169,7 +2169,7 @@ movement_reformist_socialist = {
 	character_support_trigger = {
 		OR = {
 			bpm_character_is_socialist_econ = yes
-			has_ideology = ideology:ideology_social_democrat
+			has_ideology = ideology:ideology_state_socialist
 			AND = {
 				OR = { 
 					interest_group ?= { is_interest_group_type = ig_trade_unions } 
@@ -2205,7 +2205,7 @@ movement_reformist_socialist = {
 		if = {
 			limit = {
 				OR = {
-					has_ideology = ideology:ideology_social_democrat
+					has_ideology = ideology:ideology_state_socialist
 					has_ideology = ideology:ideology_humanitarian
 					has_ideology = ideology:ideology_socialist_leader
 				}
@@ -2218,7 +2218,7 @@ movement_reformist_socialist = {
 					has_ideology = ideology:ideology_vanguardist
 					has_ideology = ideology:ideology_anarchist
 					has_ideology = ideology:ideology_anarchist_syndicalist
-					has_ideology = ideology:ideology_communist
+					has_ideology = ideology:ideology_communist_leader
 					has_ideology = ideology:ideology_agrarian_socialist_leader
 					has_ideology = ideology:ideology_syndicalist
 

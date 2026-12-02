@@ -304,8 +304,8 @@ REPLACE_OR_CREATE:law_colonial_administration = {
 		country_electoral_confidence_impact_mult = -1
 		# country_bpm_base_mandate_add = 60
 
-		state_radicals_and_loyalists_from_sol_change_mult = 0.25 # PLP
-		state_radicals_from_political_movements_mult = 0.75		# PLP
+		state_radicals_and_loyalists_from_sol_change_mult = 0.15 # PLP
+		state_radicals_from_political_movements_mult = 0.6		# PLP
 	}
 
 	can_impose = {
@@ -1403,19 +1403,19 @@ REPLACE_OR_CREATE:law_organic_democracy = {
 		handle_possible_absent_caciquismo_variables = yes
 		inherit_caciquismo_effect = yes
 		inherit_free_elections_effect = yes
-		# if = {
-		# 	limit = {
-		# 		has_law = law_type:law_monarchy
-		# 		has_variable = king_in_parliament_possible
-		# 		NOT = {
-		# 			has_journal_entry = je_king_in_parliament
-		# 		}
-		# 	}
-		# 	custom_tooltip = {
-		# 		text = king_in_parliament_tt
-		# 		add_journal_entry = { type = je_king_in_parliament }
-		# 	}
-		# }
+		if = {
+			limit = {
+				has_law = law_type:law_monarchy
+				has_variable = king_in_parliament_possible
+				NOT = {
+					has_journal_entry = je_king_in_parliament
+				}
+			}
+			custom_tooltip = {
+				text = king_in_parliament_tt
+				add_journal_entry = { type = je_king_in_parliament }
+			}
+		}
 	}
 	
 	ai_will_do = {
