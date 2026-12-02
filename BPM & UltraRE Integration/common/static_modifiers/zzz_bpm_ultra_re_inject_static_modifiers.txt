@@ -10,3 +10,10 @@ INJECT:bpm_repeatable_law_military_reform_result = {
 INJECT:bpm_repeatable_law_military_reform_result_better = {
 	country_military_tech_research_speed_mult = -0.5
 }
+
+
+INJECT:base_values = {
+	owner.modifier:country_bpm_uhre_officers_min_wealth = 0
+	country_bpm_uhre_officers_min_wealth = 10
+	#country_pec_officers_literacy = 0.2
+}

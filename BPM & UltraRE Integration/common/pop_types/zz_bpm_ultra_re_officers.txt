@@ -12,16 +12,32 @@
 					}
 					is_pop_type = soldiers
 				}
-				wealth > 10 #was none
-				literacy_rate > 0.05 #was none
+				wealth > owner.modifier:country_bpm_uhre_officers_min_wealth
+				literacy_rate > 0.2
+				#literacy_rate > owner.modifier:country_pec_officers_literacy
 			}
 			# baseline: ( literacy - 0.2 ) * 10, norm 2 for Soldiers with Literacy 30%
-			add = {
-				value = literacy_rate
-				subtract = 0.2 # was 0.2
-				min = 0
-				multiply = 5 #was 10
-				desc = "QUALIFICATIONS_LITERACY_FACTOR"
+			if = {
+				limit = {
+					pec_uhre_compat_is_active = yes
+				}
+				add = {
+					value = literacy_rate
+					#subtract = owner.modifier:country_pec_officers_literacy 
+					subtract = 0.2
+					min = 0
+					multiply = 5 #was 10
+					desc = "QUALIFICATIONS_LITERACY_FACTOR"
+				}
+			}
+			else = {
+				add = {
+					value = literacy_rate
+					subtract = 0.2
+					min = 0
+					multiply = 5 #was 10
+					desc = "QUALIFICATIONS_LITERACY_FACTOR"
+				}
 			}
 			if = {
 				limit = {
@@ -48,8 +64,7 @@
 				add = {
 					desc = "QUALIFICATIONS_OFFICERS_PURCHASED_COMISSIONS"
 					value = wealth
-					subtract = 25
-					multiply = 0.2 
+					divide = 20
 				}
 			}
 			if = {
@@ -57,30 +72,9 @@
 					is_pop_type = aristocrats
 					NOT = { owner = { has_law_or_variant = law_type:law_elected_officers } }
 				}
-				
-				if = {
-					limit = { owner = { has_law_or_variant = law_type:law_noble_officers } }
-					multiply = {
-						value = 12 
-						desc = "QUALIFICATIONS_OFFICERS_ARISTOCRATIC_OFFICERS_ARISTOCRATS"
-					}
-				}
-				else_if = {
-					limit = {
-						owner = {
-							has_law_or_variant = law_type:law_purchased_officers
-						}
-					}
-					multiply = {
-						value = 8 
-						desc = "QUALIFICATIONS_OFFICERS_PURCHASED_COMISSIONS_ARISTOCRATS"
-					}
-				}
-				else = {
-					multiply = {
-						value = 6 #was 10 in ULTRA RE
-						desc = "QUALIFICATIONS_FAVORED_TYPE"
-					}
+				multiply = {
+					value = 10 #was 5
+					desc = "QUALIFICATIONS_FAVORED_TYPE"
 				}
 			}
 			if = {
@@ -105,7 +99,7 @@
 					owner = { has_law_or_variant = law_type:law_elected_officers }
 				}
 				multiply = {
-					value = 4
+					value = 5
 					desc = "QUALIFICATIONS_ELECTED_OFFICERS"
 				}
 			}
@@ -119,6 +113,33 @@
 					desc = "QUALIFICATIONS_PROFESSIONAL_OFFICERS"
 				}
 			}
+
+			if = {
+				limit = {
+					has_law_or_variant = law_type:law_professional_officers
+					NOT = {
+						is_pop_type = soldiers
+					}
+				}
+				multiply = {
+					value = 0.75
+					desc = "QUALIFICATIONS_PROFESSIONAL_OFFICERS"
+				}
+			}
+
+			if = {
+				limit = {
+					has_law_or_variant = law_type:law_elected_officers
+					NOT = {
+						is_pop_type = soldiers
+					}
+				}
+				multiply = {
+					value = 0.1
+					desc = "QUALIFICATIONS_ELECTED_OFFICERS"
+				}
+			}
+
 			if = {
 				limit = { owner = { has_law_or_variant = law_type:law_political_officers } }
 				if = {
@@ -127,29 +148,17 @@
 					}
 					multiply = {
 						desc = "QUALIFICATIONS_LAW_POLITICAL_OFFICERS"
-						value = 5
+						value = 3
 					}
 				}
 				else = {
 					multiply = {
 						desc = "QUALIFICATIONS_LAW_POLITICAL_OFFICERS"
-						value = 0.6
+						value = 0.5
 					}
 				}
 			}
-			if = {
-				limit = {
-					owner = {
-						has_law = law_type:law_noble_officers
-						NOT = { has_law = law_type:law_warrior_caste }
-					}
-					NOT = { is_pop_type = aristocrats }
-				}
-				multiply = {
-					value = 0.1
-					desc = "QUALIFICATIONS_OFFICERS_PEASANT_LEVIES"
-				}
-			}
+	
 			if = {
 				limit = {
 					owner = {
@@ -162,6 +171,19 @@
 				multiply = {
 					value = 0
 					desc = "QUALIFICATIONS_OFFICERS_WARRIOR_CASTE"
+				}
+			}
+
+			if = {
+				limit = {
+					owner = {
+						has_law_or_variant = law_type:law_noble_officers
+					}
+					NOT = { is_pop_type = aristocrats }
+				}
+				multiply = {
+					value = 0.1
+					desc = "QUALIFICATIONS_OFFICERS_PEASANT_LEVIES"
 				}
 			}
 			if = {
@@ -211,12 +233,50 @@
 			}
 		}
 		else_if = {
+			limit = { 
+				PEC_is_active = yes 
+				is_pop_type = soldiers
+			}
+			add = {
+				value = literacy_rate
+				desc = "QUALIFICATIONS_LITERACY_FACTOR"
+			}
+			if = {
+				limit = {
+					owner = {
+						is_at_war = yes
+					}
+					is_employed = yes
+					workplace = {
+						has_deployed_units = yes
+					}
+				}
+				multiply = {
+					value = 5
+					desc = "QUALIFICATIONS_DEPLOYED_SERVICEMEN"
+				}
+			}
+		}
+		else_if = {
 			limit = {
 				is_peasant_under_serfdom = yes
 			}
 			value = {
 				desc = "QUALIFICATIONS_PEASANTS_UNDER_SERFDOM"
 				value = 0
+			}
+		}
+		else_if = {
+			limit = { wealth < owner.modifier:country_bpm_uhre_officers_min_wealth }
+			value = {
+				desc = "QUALIFICATIONS_INSUFFICIENT_WEALTH_DECAY"
+				value = -2
+			}
+		}
+		else = {
+			value = {
+				desc = "QUALIFICATIONS_INSUFFICIENT_LITERACY_DECAY"
+				value = -2
 			}
 		}
 	}

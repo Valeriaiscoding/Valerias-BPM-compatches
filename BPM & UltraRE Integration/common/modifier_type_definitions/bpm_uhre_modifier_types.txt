@@ -125,3 +125,22 @@ country_bpm_liberal_consciousness_target_mult = {
 	color = good
 }
 
+country_bpm_uhre_officers_min_wealth ={
+	script_only = yes
+	decimals=0
+	color=bad
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+country_pec_officers_literacy={
+	script_only = yes
+	decimals=0
+	color=bad
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}

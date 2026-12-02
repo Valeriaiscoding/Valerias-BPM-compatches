@@ -2,11 +2,18 @@
 	on_activate = {
 		custom_tooltip = QUALIFICATIONS_OFFICERS_PEASANT_LEVIES_DESC
 	}
+	modifier = {
+		#country_pec_officers_literacy = -0.15
+	}
 }
 
 INJECT:law_purchased_officers = {
 	on_activate = {
 		custom_tooltip = QUALIFICATIONS_OFFICERS_PURCHASED_COMISSIONS_DESC
+	}
+	modifier = {
+		country_bpm_uhre_officers_min_wealth = 10
+		
 	}
 }
 
@@ -15,11 +22,16 @@ INJECT:law_political_officers = {
 		custom_tooltip = QUALIFICATIONS_POLITICAL_OFFICERS_DESC
 		custom_tooltip = QUALIFICATIONS_POLITICAL_OFFICERS_NON_BUREAUCRATS_DESC
 	}
+	modifier = {
+	}
 }
 
 INJECT:law_professional_officers = {
 	on_activate = {
 		custom_tooltip = QUALIFICATIONS_PROFESSIONAL_OFFICERS_DESC
+	}
+	modifier = {
+		#country_pec_officers_literacy = 0.3
 	}
 }
 
@@ -27,5 +39,9 @@ INJECT:law_elected_officers = {
 	on_activate = {
 		custom_tooltip = QUALIFICATIONS_ELECTED_OFFICERS_DESC
 		custom_tooltip = QUALIFICATIONS_ELECTED_OFFICERS_ARISTOCRATS_DESC
+	}
+	modifier = {
+		country_bpm_uhre_officers_min_wealth = -10
+		#country_pec_officers_literacy = 0.4
 	}
 }

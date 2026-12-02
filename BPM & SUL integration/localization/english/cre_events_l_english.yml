@@ -27,8 +27,8 @@ cre_events.4.f: ""Man is only free if he is prepared to kill every hangman and e
 cre_events.4.a: "Death to the oppressors of workers!"
 
 replace_commanders_with_anarchists: "Every [concept_commander] is replaced with a newly-elected [GetIdeology('ideology_anarchist').GetName] officer, unless they are [GetIdeology('ideology_moderate').GetName], #tooltippable;tooltip:[GetPlayer.GetTooltipTag],socialist_ideologies_list_tt Socialist#!, or have a [concept_popularity] of 50 or higher"
-replace_commanders_with_vanguardists: "Every [concept_commander] is replaced with a newly-appointed [GetIdeology('ideology_vanguardist').GetName] officer, unless they are [GetIdeology('ideology_moderate').GetName], [GetIdeology('ideology_communist').GetName], or already [GetIdeology('ideology_vanguardist').GetName]"
-replace_commanders_with_communists: "Every [concept_commander] is replaced with a newly-elected [GetIdeology('ideology_communist').GetName] officer, unless they are [GetIdeology('ideology_moderate').GetName] or already #tooltippable;tooltip:[GetPlayer.GetTooltipTag],socialist_ideologies_list_tt Socialist#!"
+replace_commanders_with_vanguardists: "Every [concept_commander] is replaced with a newly-appointed [GetIdeology('ideology_vanguardist').GetName] officer, unless they are [GetIdeology('ideology_moderate').GetName], [GetIdeology('ideology_communist_leader').GetName], or already [GetIdeology('ideology_vanguardist').GetName]"
+replace_commanders_with_communists: "Every [concept_commander] is replaced with a newly-elected [GetIdeology('ideology_communist_leader').GetName] officer, unless they are [GetIdeology('ideology_moderate').GetName] or already #tooltippable;tooltip:[GetPlayer.GetTooltipTag],socialist_ideologies_list_tt Socialist#!"
 
 cre_events.5.t: "Red [SCOPE.sCountry('first_council_republic').GetName] Rising"
 cre_events.5.d: "The consolidation of the socialist government in [SCOPE.sCountry('first_council_republic').GetName] has energized sympathetic movements across the world. [SCOPE.sCountry('first_council_republic').GetAdjectiveNoFormatting] agitators have begun to arrive in [ROOT.GetCountry.GetName], intent on spreading the revolution."
