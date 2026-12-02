@@ -31,7 +31,7 @@ bpm_mog_pli_ino_stability = { optimal value
 			limit = { var:bpm_political_stability > 66 }	
 			subtract = {
 				value = var:bpm_political_stability
-				subtract = 60
+				subtract = 66
 				multiply = 0.0075
 			}
 		}
@@ -111,7 +111,7 @@ REPLACE:mog_pli_innovation_increment = {
 			# TODO LOC
 			value = owner.var:bpm_political_stability
 			subtract = 66
-			multiply = -0.5  # -0.25 to 0.5
+			multiply = -0.075  # -0.025 to 0.05
 			floor = yes
 			multiply = 0.01
 			desc = "PLI_BPM_POLITICAL_STABILITY"
@@ -338,7 +338,6 @@ REPLACE:mog_pli_ino_economic_system = {			# Max 5		- Best: Coop/LF
 	}
 }
 
-
 ### Technology Proliferation Values
 REPLACE:mog_pli_proliferation_target = {	# This represents the conditions which support independent innovation incentives
 	value = 0
@@ -355,7 +354,7 @@ REPLACE:mog_pli_proliferation_target = {	# This represents the conditions which 
 	add = mog_pli_pro_labor_rights			# Max 5		- Best: Worker Protections
 	add = mog_pli_pro_women					# Max 5		- Best: Women's Suffrage
 	# NEW
-	add = mog_pli_pro_centralization 		# Max 15	- Best: Unitary
+	add = bpm_mog_pli_pro_centralization 		# Max 15	- Best: Unitary
 	multiply = bpm_mog_pli_pro_stability
 	# Now also affected by diplomacy laws and institution
 	multiply = mog_pli_pro_isolationism_mult 			# Effectiveness of everything is nerfed by variants of isolationism
@@ -444,8 +443,8 @@ REPLACE:mog_pli_proliferation_increment = {
 		add = {
 			# TODO LOC
 			value = owner.var:bpm_political_stability
-			subtract = 50
-			multiply = -0.007 # -0.35 to 0.35
+			subtract = 66
+			multiply = -0.0075 # -0.25 to 0.5
 			desc = "PLI_BPM_POLITICAL_STABILITY"
 			format = PLI_2DECIMAL_SCRIPT_VALUE_FORMAT
 		}
@@ -560,7 +559,7 @@ REPLACE:mog_pli_pro_economic_system = {			# Max 5		- Best: Interventionism/Comma
 	}
 }
 
-mog_pli_pro_centralization = { # max 15		- Best: Unitary
+bpm_mog_pli_pro_centralization = { # max 15		- Best: Unitary
 	if = {
 		limit = { has_law_or_variant = law_type:law_ad_hoc_centralization }
 		add = 0
@@ -771,6 +770,38 @@ REPLACE:mog_pli_pro_bureaucracy = {				# Max 15	- Best: Appointed
 		add = {
 			value = 1
 			add = government_wage_level_value		# Ranges from 0 to 4
+			divide = 10
+		}
+	}
+}
+
+bpm_mog_pli_pro_officers = {				# Max  - Best: 
+	if = {
+		limit = { has_law_or_variant = law_type:law_noble_officers }
+		add = 3		# Yes really
+	}
+	else_if = {
+		limit = { 
+			OR = {
+				has_law_or_variant = law_type:law_purchased_officers
+				has_law_or_variant = law_type:law_political_officers
+			}
+		}
+		add = 6
+	}
+	else_if = {
+		limit = { has_law_or_variant = law_type:professional_officers }
+		add = 15
+	}
+	else_if = {
+		limit = { has_law_or_variant = law_type:law_elected_officers }
+		add = 8
+	}	
+	multiply = {	# Some value between 50% and 100%
+		value = 0.5
+		add = {
+			value = 1
+			add = military_wage_level		# Ranges from 0 to 4
 			divide = 10
 		}
 	}

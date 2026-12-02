@@ -15,6 +15,7 @@
 		subtract = mog_pli_cor_labour					# Max 10
 		subtract = mog_pli_cor_free_speech				# Max 5
 		subtract = mog_pli_cor_welfare					# Max 5
+		subtract = bpm_mog_pli_cor_officers
 		#add = mog_pli_pec_corruption_add
 		subtract = bpm_mog_pli_cor_centralization
 		multiply = mog_pli_pec_corruption_mult
@@ -401,6 +402,39 @@ REPLACE:mog_pli_cor_labour = {					# Max 10
 	}
 	else = {	# For Random Modded laws
 		add = mog_pli_cor_labour_modded
+	}
+}
+
+bpm_mog_pli_cor_officers = { # max 10
+	if = {
+		limit = {
+			has_law_or_variant = law_type:law_noble_officers
+		}
+		add = 2
+	}
+	else_if = {
+		limit = {
+			has_law_or_variant = law_type:law_purchased_officers
+		}
+		add = 0
+	}
+	else_if = {
+		limit = {
+			has_law_or_variant = law_type:professional_officers
+		}
+		add = 7
+	}
+	else_if = {
+		limit = {		
+			has_law_or_variant = law_type:law_political_officers
+		}
+		add = 4
+	}
+	else_if = {
+		limit = {
+			has_law_or_variant = law_type:elected_officers
+		}
+		add = 10
 	}
 }
 

@@ -136,34 +136,11 @@ REPLACE:mog_pli_investment_target = {	# This represents the conditions which sup
 
 
 	
-	multiply = bpm_mog_pli_inv_stability # maybe should be enabled by game rule
+	#multiply = bpm_mog_pli_inv_stability # maybe should be enabled by game rule
 	
 	max = {									# This can actually take it down to 0, but this is the only thing that should be able to do so.
 		value = 100
 		multiply = mog_pli_max_investment_willingness_from_ip
-	}
-}
-
-bpm_mog_pli_inv_stability = { optimal value 50-66 
-	value = 1
-	if = {
-		limit = { has_variable = var:bpm_political_stability }
-		if = {
-			limit = { var:bpm_political_stability > 66 }	
-			subtract = {
-				value = var:bpm_political_stability
-				subtract = 60
-				multiply = 0.0075
-			}
-		}
-		else_if = {
-			limit = { var:bpm_political_stability < 50 }
-			subtract = {
-				value = 50
-				subtract = var:bpm_political_stability
-				multiply = 0.0125
-			}
-		}
 	}
 }
 
