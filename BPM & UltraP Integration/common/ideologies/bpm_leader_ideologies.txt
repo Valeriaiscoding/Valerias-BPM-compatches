@@ -3814,10 +3814,10 @@ ideology_socialist_leader = {
 			# More likely if issues are relevant
 			if = {
 				limit = {
-					owner.ideology_communist_disfavoured_laws > 0
+					owner.ideology_communist_leader_disfavoured_laws > 0
 				}
 				add = {
-					value = owner.ideology_communist_disfavoured_laws
+					value = owner.ideology_communist_leader_disfavoured_laws
 					multiply = 8
 					desc = "DISFAVORED_LAWS"
 				}
@@ -3826,10 +3826,10 @@ ideology_socialist_leader = {
 			# Less likely if issues are not relevant
 			if = {
 				limit = {
-					owner.ideology_communist_favoured_laws > 0
+					owner.ideology_communist_leader_favoured_laws > 0
 				}
 				subtract = {
-					value = owner.ideology_communist_favoured_laws
+					value = owner.ideology_communist_leader_favoured_laws
 					multiply = 8
 					desc = "FAVORED_LAWS"
 				}
@@ -3969,10 +3969,10 @@ ideology_socialist_leader = {
 			# More likely if issues are relevant
 			if = {
 				limit = {
-					owner.ideology_communist_disfavoured_laws > 0
+					owner.ideology_communist_leader_disfavoured_laws > 0
 				}
 				add = {
-					value = owner.ideology_communist_disfavoured_laws
+					value = owner.ideology_communist_leader_disfavoured_laws
 					multiply = 8
 				}
 			}
@@ -3980,10 +3980,10 @@ ideology_socialist_leader = {
 			# Less likely if issues are not relevant
 			if = {
 				limit = {
-					owner.ideology_communist_favoured_laws > 0
+					owner.ideology_communist_leader_favoured_laws > 0
 				}
 				subtract = {
-					value = owner.ideology_communist_favoured_laws
+					value = owner.ideology_communist_leader_favoured_laws
 					multiply = 8
 				}
 			}
@@ -4445,7 +4445,7 @@ ideology_syndicalist = {
 	}
 }
 
-REPLACE_OR_CREATE:ideology_social_democrat = {
+REPLACE_OR_CREATE:ideology_state_socialist = {
 	icon = "gfx/interface/icons/ideology_icons/ideology_leader/ideology_leader_proletarian.dds"
 	
 	character_ideology = yes
@@ -4532,7 +4532,7 @@ REPLACE_OR_CREATE:ideology_social_democrat = {
 	}
 
 	interest_group_leader_trigger = {
-		ideology_social_democrat_valid_trigger = yes
+		ideology_state_socialist_valid_trigger = yes
 	}
 	
 	interest_group_leader_weight = {
@@ -4563,10 +4563,10 @@ REPLACE_OR_CREATE:ideology_social_democrat = {
 		# More likely if issues are relevant
 		if = {
 			limit = {
-				owner.ideology_social_democrat_disfavoured_laws > 0
+				owner.ideology_state_socialist_disfavoured_laws > 0
 			}
 			add = {
-				value = owner.ideology_social_democrat_disfavoured_laws
+				value = owner.ideology_state_socialist_disfavoured_laws
 				multiply = 10 # Caste laws don't count by default
 				desc = "DISFAVORED_LAWS"
 			}
@@ -4668,7 +4668,7 @@ REPLACE_OR_CREATE:ideology_social_democrat = {
 
 	non_interest_group_leader_trigger = {
         interest_group = {
-    		ideology_social_democrat_valid_trigger = yes
+    		ideology_state_socialist_valid_trigger = yes
     	}
 		# Agitator ideologies should disapprove of a current law
 		NAND = {
@@ -4701,10 +4701,10 @@ REPLACE_OR_CREATE:ideology_social_democrat = {
 		# More likely if issues are relevant
 		if = {
 			limit = {
-				owner.ideology_social_democrat_disfavoured_laws > 0
+				owner.ideology_state_socialist_disfavoured_laws > 0
 			}
 			add = {
-				value = owner.ideology_social_democrat_disfavoured_laws
+				value = owner.ideology_state_socialist_disfavoured_laws
 				multiply = 10 # Caste laws don't count by default
 			}
 		}
@@ -4756,7 +4756,7 @@ REPLACE_OR_CREATE:ideology_social_democrat = {
 	}
 }
 
-REPLACE_OR_CREATE:ideology_communist = {
+REPLACE_OR_CREATE:ideology_communist_leader = {
 	icon = "gfx/interface/icons/ideology_icons/ideology_leader/ideology_leader_communist.dds"
 	
 	character_ideology = yes
@@ -4834,7 +4834,7 @@ REPLACE_OR_CREATE:ideology_communist = {
 	}
 	
 	interest_group_leader_trigger = {
-		ideology_communist_valid_trigger = yes
+		ideology_communist_leader_valid_trigger = yes
 	}
 	
 	interest_group_leader_weight = {
@@ -4851,10 +4851,10 @@ REPLACE_OR_CREATE:ideology_communist = {
 		# More likely if issues are relevant
 		if = {
 			limit = {
-				owner.ideology_communist_disfavoured_laws > 0
+				owner.ideology_communist_leader_disfavoured_laws > 0
 			}
 			add = {
-				value = owner.ideology_communist_disfavoured_laws
+				value = owner.ideology_communist_leader_disfavoured_laws
 				multiply = 8
 				desc = "DISFAVORED_LAWS"
 			}
@@ -4863,10 +4863,10 @@ REPLACE_OR_CREATE:ideology_communist = {
 		# Less likely if issues are not relevant
 		if = {
 			limit = {
-				owner.ideology_communist_favoured_laws > 0
+				owner.ideology_communist_leader_favoured_laws > 0
 			}
 			subtract = {
-				value = owner.ideology_communist_favoured_laws
+				value = owner.ideology_communist_leader_favoured_laws
 				multiply = 8
 				desc = "FAVORED_LAWS"
 			}
@@ -4979,7 +4979,7 @@ REPLACE_OR_CREATE:ideology_communist = {
 
 	non_interest_group_leader_trigger = {
         interest_group = {
-    		ideology_communist_valid_trigger = yes 
+    		ideology_communist_leader_valid_trigger = yes 
     	}
 		NAND = {
 			has_role_of_type = agitator
@@ -5014,10 +5014,10 @@ REPLACE_OR_CREATE:ideology_communist = {
 		# More likely if issues are relevant
 		if = {
 			limit = {
-				owner.ideology_communist_disfavoured_laws > 0
+				owner.ideology_communist_leader_disfavoured_laws > 0
 			}
 			add = {
-				value = owner.ideology_communist_disfavoured_laws
+				value = owner.ideology_communist_leader_disfavoured_laws
 				multiply = 8
 			}
 		}
@@ -5025,10 +5025,10 @@ REPLACE_OR_CREATE:ideology_communist = {
 		# Less likely if issues are not relevant
 		if = {
 			limit = {
-				owner.ideology_communist_favoured_laws > 0
+				owner.ideology_communist_leader_favoured_laws > 0
 			}
 			subtract = {
-				value = owner.ideology_communist_favoured_laws
+				value = owner.ideology_communist_leader_favoured_laws
 				multiply = 8
 			}
 		}
