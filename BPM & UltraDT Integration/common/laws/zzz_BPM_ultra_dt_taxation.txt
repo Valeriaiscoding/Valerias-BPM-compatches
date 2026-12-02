@@ -21,11 +21,87 @@ INJECT:law_land_based_taxation = {
 	tax_modifier_high = {
 		tax_consumption_add = -0.125
 		tax_income_add = -0.085
+		country_bpm_labor_consciousness_target_mult = 0.05
 	}
 
 	tax_modifier_very_high = {
 		tax_consumption_add = -0.15
 		tax_income_add = -0.10
+		country_bpm_labor_consciousness_target_mult = 0.1
 	}
 }
 
+INJECT:law_per_capita_based_taxation = {
+	tax_modifier_very_low = {
+		
+	}
+
+	tax_modifier_low = {
+		
+	}
+
+	tax_modifier_medium = {
+		
+	}
+
+	tax_modifier_high = {
+		country_bpm_labor_consciousness_target_mult = 0.1
+	}
+
+	tax_modifier_very_high = {
+		country_bpm_labor_consciousness_target_mult = 0.2
+	}
+}
+
+INJECT:law_proportional_taxation = {
+	modifier = {
+		
+	}
+
+	tax_modifier_very_low = {
+		
+	}
+
+	tax_modifier_low = {
+		
+	}
+
+	tax_modifier_medium = {
+		country_bpm_liberal_consciousness_target_mult = 0.05
+		country_bpm_labor_consciousness_target_mult = 0.05
+	}
+
+	tax_modifier_high = {
+		country_bpm_liberal_consciousness_target_mult = 0.1
+		country_bpm_labor_consciousness_target_mult = 0.1
+	}
+
+	tax_modifier_very_high = {
+		country_bpm_liberal_consciousness_target_mult = 0.15
+		country_bpm_labor_consciousness_target_mult = 0.15
+	}
+}
+
+INJECT:law_graduated_taxation = {
+	tax_modifier_very_low = {
+		
+	}
+
+	tax_modifier_low = {
+		
+	}
+
+	tax_modifier_medium = {
+		country_bpm_liberal_consciousness_target_mult = 0.05
+	}
+
+	tax_modifier_high = {
+		country_bpm_liberal_consciousness_target_mult = 0.1
+		country_bpm_labor_consciousness_target_mult = 0.05
+	}
+
+	tax_modifier_very_high = {
+		country_bpm_liberal_consciousness_target_mult = 0.2
+		country_bpm_labor_consciousness_target_mult = 0.1
+	}
+}

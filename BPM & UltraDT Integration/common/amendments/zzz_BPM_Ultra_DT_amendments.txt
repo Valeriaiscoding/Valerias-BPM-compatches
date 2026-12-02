@@ -12,6 +12,7 @@
 
 	modifier = {
 		country_rigidity_baseline_add = -10
+		state_radicals_from_political_movements_mult = 0.25
 		#interest_group_in_government_attraction_mult = -0.25
 	}
 
@@ -110,12 +111,14 @@ REPLACE_OR_CREATE:amendment_preserved_traditional_taxation = {
 		tax_land_add = 0.375
 		tax_per_capita_add = 0.5
 		tax_income_add = -0.15
+		country_bpm_labor_consciousness_target_mult = 0.05
 	}
 
 	tax_modifier_very_high = {
 		tax_land_add = 0.5
 		tax_per_capita_add = 0.75
 		tax_income_add = -0.225
+		country_bpm_labor_consciousness_target_mult = 0.1
 	}
 
 	possible = {
@@ -259,6 +262,8 @@ REPLACE_OR_CREATE:amendment_dividend_tax_reduction = {
 		state_clergymen_investment_pool_contribution_add = 0.02
 		state_aristocrats_investment_pool_contribution_add = 0.02
 		state_capitalists_investment_pool_contribution_add = 0.03
+		
+		country_bpm_liberal_consciousness_target_mult = -0.05
 	}
 
 	tax_modifier_very_high = {
@@ -272,6 +277,8 @@ REPLACE_OR_CREATE:amendment_dividend_tax_reduction = {
 		state_clergymen_investment_pool_contribution_add = 0.03
 		state_aristocrats_investment_pool_contribution_add = 0.03
 		state_capitalists_investment_pool_contribution_add = 0.045
+
+		country_bpm_liberal_consciousness_target_mult = -0.075
 	}
 
 	possible = {
@@ -315,6 +322,7 @@ REPLACE_OR_CREATE:amendment_extra_dividend_tax = { #up to 95% like in USA in WW2
 
 	modifier = {
 		#interest_group_in_government_attraction_mult = -0.25
+		state_radicals_from_political_movements_mult = 0.25
 		country_rigidity_baseline_add = -10
 	}
 
@@ -342,6 +350,8 @@ REPLACE_OR_CREATE:amendment_extra_dividend_tax = { #up to 95% like in USA in WW2
 		state_clergymen_investment_pool_contribution_add = -0.08
 		state_aristocrats_investment_pool_contribution_add = -0.08
 		state_capitalists_investment_pool_contribution_add = -0.12
+
+		country_bpm_liberal_consciousness_target_mult = 0.05
 	}
 
 	tax_modifier_high = {
@@ -355,6 +365,8 @@ REPLACE_OR_CREATE:amendment_extra_dividend_tax = { #up to 95% like in USA in WW2
 		state_clergymen_investment_pool_contribution_add = -0.09
 		state_aristocrats_investment_pool_contribution_add = -0.09
 		state_capitalists_investment_pool_contribution_add = -0.135
+
+		country_bpm_liberal_consciousness_target_mult = 0.1
 	}
 
 	tax_modifier_very_high = {
@@ -368,6 +380,8 @@ REPLACE_OR_CREATE:amendment_extra_dividend_tax = { #up to 95% like in USA in WW2
 		state_clergymen_investment_pool_contribution_add = -0.1
 		state_aristocrats_investment_pool_contribution_add = -0.1
 		state_capitalists_investment_pool_contribution_add = -0.15
+
+		country_bpm_liberal_consciousness_target_mult = 0.15
 	}
 
 	possible = {
