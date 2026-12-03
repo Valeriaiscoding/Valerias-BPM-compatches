@@ -1,0 +1,34 @@
+﻿REPLACE:bpm_remove_centralization_workaround_modifiers = {
+	remove_modifier = institution_law_confederated_workaround
+	remove_modifier = institution_law_federated_workaround
+	institution:institution_centralization ?= {
+        remove_modifier = institution_ai_centralization_workaround
+    }
+	every_scope_state = {
+		remove_modifier = institution_law_confederated_colony_workaround
+		remove_modifier = institution_law_federated_colony_workaround
+		remove_modifier = institution_law_devolved_colony_workaround
+		remove_modifier = institution_law_unitary_colony_workaround
+	}
+}
+
+REPLACE:bpm_centralization_institution_ai_balance = {
+	if = {
+		limit = { is_player = no }
+		if = {
+			limit = {
+				exists = root
+				institution_investment_level = { institution = institution_centralization value < 4 }
+			}
+			institution:institution_centralization ?= {
+                add_modifier = {
+                    name = institution_ai_centralization_workaround
+                    multiplier = {
+                        value = 4
+                        subtract = root.owner.institution:institution_centralization.investment
+                    }
+                }
+            }
+		}
+	}
+}

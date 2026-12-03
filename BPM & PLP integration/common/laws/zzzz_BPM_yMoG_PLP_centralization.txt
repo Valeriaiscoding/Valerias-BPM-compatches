@@ -2,42 +2,33 @@
 	modifier = {
 		state_migration_pull_mult = -0.05
 		state_radicals_and_loyalists_from_sol_change_mult = -0.25
-		country_acceptance_homeland_add = 10
 	}
 }
 
 INJECT:law_confederated = {
 	modifier = {
 		state_radicals_and_loyalists_from_sol_change_mult = -0.25
-		state_radicals_from_political_movements_mult = -0.25
-		country_acceptance_homeland_add = 15
 	}
 	institution_modifier = {
-		state_radicals_and_loyalists_from_sol_change_mult = 0.05
-		state_radicals_from_political_movements_mult = 0.05
+		state_radicals_and_loyalists_from_sol_change_mult = 0.03
 	}
 }
 
 INJECT:law_federated = {
 	modifier = {
-		state_radicals_and_loyalists_from_sol_change_mult = -0.1
-		state_radicals_from_political_movements_mult = -0.1
-		country_acceptance_homeland_add = 10
+		state_radicals_and_loyalists_from_sol_change_mult = -0.15
 	}
 	institution_modifier = {
 		state_radicals_and_loyalists_from_sol_change_mult = 0.05
-		state_radicals_from_political_movements_mult = 0.05
 	}
 }
 
 
 INJECT:law_devolved = {
 	modifier = {
-		country_acceptance_homeland_add = 5
 	}
 	institution_modifier = {
 		state_radicals_and_loyalists_from_sol_change_mult = 0.05
-		state_radicals_from_political_movements_mult = 0.05
 	}
 }
 
@@ -45,7 +36,7 @@ INJECT:law_unitary = {
 	modifier = {
 	}
 	institution_modifier = {
-		state_radicals_and_loyalists_from_sol_change_mult = 0.07
-		state_radicals_from_political_movements_mult = 0.07
+		state_radicals_and_loyalists_from_sol_change_mult = 0.075
+		state_radicals_from_political_movements_mult = 0.075
 	}
 }

@@ -1,0 +1,24 @@
+﻿TRY_INJECT:law_ad_hoc_centralization = {
+	modifier = {
+		country_acceptance_homeland_add = 10
+	}
+}
+
+TRY_INJECT:law_confederated = {
+	modifier = {
+		country_acceptance_homeland_add = 15
+	}
+}
+
+TRY_INJECT:law_federated = {
+	modifier = {
+		country_acceptance_homeland_add = 10
+	}
+}
+
+
+TRY_INJECT:law_devolved = {
+	modifier = {
+		country_acceptance_homeland_add = 5
+	}
+}

@@ -1,0 +1,62 @@
+INJECT:amendment_bourgeois_specialists = {
+    modifier = {
+        country_authority_add = 20
+        country_voting_power_mult = -0.1
+    }
+}
+
+INJECT:amendment_electoral_clientelism = {
+    modifier = {
+        state_radicals_and_loyalists_from_sol_change_mult = 0.1
+		state_radicals_from_political_movements_mult = 0.1
+    }
+}
+
+INJECT:amendment_tradition_of_free_elections = {
+    modifier = {
+        state_radicals_and_loyalists_from_sol_change_mult = -0.1
+		state_radicals_from_political_movements_mult = -0.1
+    }
+}
+
+INJECT:amendment_voting_age_25 = {
+    modifier = {
+        state_radicals_and_loyalists_from_sol_change_mult = -0.1
+		state_radicals_from_political_movements_mult = -0.1
+    }
+}
+
+INJECT:amendment_voting_age_21 = {
+    modifier = {
+        state_radicals_and_loyalists_from_sol_change_mult = -0.05
+		state_radicals_from_political_movements_mult = -0.05
+    }
+}
+
+INJECT:amendment_electoral_clientelism = {
+    modifier = {
+        state_radicals_and_loyalists_from_sol_change_mult = 0.1
+		state_radicals_from_political_movements_mult = 0.1
+    }
+}
+
+INJECT:amendment_200_franc_suffrage = {
+    modifier = {
+        state_radicals_and_loyalists_from_sol_change_mult = 0.1
+		state_radicals_from_political_movements_mult = 0.1
+    }
+}
+
+INJECT:amendment_chamber_of_procurators = {
+    modifier = {
+        state_radicals_and_loyalists_from_sol_change_mult = -0.2
+		state_radicals_from_political_movements_mult = -0.2
+    }
+}
+
+INJECT:amendment_chamber_of_gentleman_deputies = {
+    modifier = {
+        state_radicals_and_loyalists_from_sol_change_mult = -0.2
+		state_radicals_from_political_movements_mult = -0.2
+    }
+}

@@ -1,3 +1,0 @@
-﻿REPLACE_OR_CREATE:Ultra_CD_is_active_trigger = {
-    always = no
-}

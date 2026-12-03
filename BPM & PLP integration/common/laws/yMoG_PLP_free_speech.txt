@@ -1,6 +1,6 @@
 ﻿INJECT:law_outlawed_dissent = {
 	institution_modifier = {
-		state_education_access_add = -0.04
+		state_education_access_add = -0.03
 	}
 }
 
@@ -15,7 +15,7 @@ INJECT:law_censorship = {
 
 INJECT:law_right_of_assembly = {
 	modifier = {
-		state_education_access_add = 0.075
+		state_education_access_add = 0.08
 	}
 	institution_modifier = {
 		state_education_access_add = -0.015

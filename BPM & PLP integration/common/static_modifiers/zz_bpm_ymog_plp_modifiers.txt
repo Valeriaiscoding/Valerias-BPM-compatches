@@ -2,34 +2,36 @@
 	state_radicals_and_loyalists_from_sol_change_mult = 0.5
 }
 
+INJECT:bpm_stability_dynamic = {
+	country_authority_add = 50
+}
+
+INJECT:bpm_stability_stagnant = {
+	country_authority_add = 100
+	#state_radicals_and_loyalists_from_sol_change_mult = -0.5
+	#state_radicals_from_political_movements_mult = -0.5
+}
+
+INJECT:electoral_confidence = {
+	#state_radicals_from_political_movements_mult = 0.25
+}
+
 INJECT:institution_ai_centralization_workaround = {
 	state_radicals_and_loyalists_from_sol_change_mult = 0.05
-	state_radicals_from_political_movements_mult = 0.05
 }
 
 INJECT:institution_law_confederated_colony_workaround = {
-	state_radicals_and_loyalists_from_sol_change_mult = 0.05
-	state_radicals_from_political_movements_mult = 0.05
+	state_radicals_and_loyalists_from_sol_change_mult = 0.03
 }
 
 INJECT:institution_law_federated_colony_workaround = {
 	state_radicals_and_loyalists_from_sol_change_mult = 0.05
-	state_radicals_from_political_movements_mult = 0.05
 }
 
 INJECT:institution_law_devolved_colony_workaround = {
 	state_radicals_and_loyalists_from_sol_change_mult = 0.05
-	state_radicals_from_political_movements_mult = 0.05
 }
 
 INJECT:institution_law_unitary_colony_workaround = {
-	state_radicals_and_loyalists_from_sol_change_mult = 0.07
-	state_radicals_from_political_movements_mult = 0.07
-}
-
-
-INJECT:land_redistribution_modifier = {
-	building_group_bg_agriculture_allowed_collectivization_add = -0.2
-	building_group_bg_ranching_allowed_collectivization_add = -0.2
-	building_group_bg_plantations_allowed_collectivization_add = -0.2
+	state_radicals_and_loyalists_from_sol_change_mult = 0.075
 }
